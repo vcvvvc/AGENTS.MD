@@ -21,7 +21,7 @@ mem012 is my memory system. At the start of a new session, or the first time I r
 - **Verification and tests:** During a single-slice stage, static review alone is sufficient; there is no need to run tests after each slice. After all slices are complete, run the tests once and report overall completion after they pass. Remove temporary reproduction artifacts once they have served their purpose.
 - **Comment requirements:** Any new complex function or module must include two comments in Chinese: one briefly describing what it does and one explaining why it is needed. Do not comment on code behavior that is obvious.
 - Use ASCII diagrams when they can clarify complex mechanisms.
-- For non-planned tasks, automatically create a Chinese Git commit after final acceptance, describing the user-visible behavior so the change can be rolled back if needed.
+- For non-planned tasks, automatically create a Git commit after final verification for easy rollback: format the subject as `<type>: <concise Chinese summary>` (`type` must be one of `feat|fix|docs|refactor|test|perf|chore|revert`, e.g., `fix: 修复了xxx`, `docs: 更新了xxx`), followed by a blank line and a concise Chinese body listing user-visible behavior changes.
 
 ## Planning
 - If the user explicitly asks for a plan, or the task involves a cross-module refactor, a core algorithm, or an architectural change, first record the Git baseline and maintain a plan in `docs/YYYY-MM-DD/*_plan.md`. Reuse an existing relevant plan and check off its steps, or create one using the current date. After all acceptance criteria pass, commit the mainline change only if the user explicitly requested it.
