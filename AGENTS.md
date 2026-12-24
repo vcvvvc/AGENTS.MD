@@ -18,6 +18,7 @@ mem012 is my memory system. At the start of a new session, or the first time I r
 ## Code Development
 - **Slice size:** When modifying code, scripts, or configuration, split complex tasks into small steps. In each turn, make one logically independent change (usually limited to one function or configuration section, with a logical diff under `35` lines). Do not implement later slices in advance. Q&A, discussion, and document editing are not subject to this limit.
 - **Slice delivery:** Proceed in logical order. After each slice, report the result of this turn, the remaining scope, and the goal and approach for the next slice, then stop and wait for the user's explicit approval before continuing.
+- Software is art. There is beauty and elegance in code. Simplicity is beauty.
 - **Verification and tests:** During a single-slice stage, static review alone is sufficient; there is no need to run tests after each slice. After all slices are complete, run the tests once and report overall completion after they pass. Remove temporary reproduction artifacts once they have served their purpose.
 - **Comment requirements:** Any new complex function or module must include two comments in Chinese: one briefly describing what it does and one explaining why it is needed. Do not comment on code behavior that is obvious.
 - Use ASCII diagrams when they can clarify complex mechanisms.
